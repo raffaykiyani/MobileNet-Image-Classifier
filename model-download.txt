@@ -1,0 +1,6 @@
+MODEL SETUP
+A compatible model binary is required for runtime.
+Suggested download URL:
+https://storage.googleapis.com/tfweb/litertjs_demo_models/mobilenetv2/torchvision_mobilenet_v2.tflite
+Save as app/src/main/assets/model.tflite
+Check tensor shapes and preprocessing in the model's documentation before running.

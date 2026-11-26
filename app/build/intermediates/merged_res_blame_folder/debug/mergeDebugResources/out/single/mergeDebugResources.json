@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.mobilenetclassifier.app-debug-32:/drawable_ic_upload.xml.flat",
+        "source": "com.example.mobilenetclassifier.app-main-34:/drawable/ic_upload.xml"
+    },
+    {
+        "merged": "com.example.mobilenetclassifier.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.mobilenetclassifier.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.mobilenetclassifier.app-debug-32:/layout_item_prediction.xml.flat",
+        "source": "com.example.mobilenetclassifier.app-main-34:/layout/item_prediction.xml"
+    },
+    {
+        "merged": "com.example.mobilenetclassifier.app-debug-32:/drawable_ic_splash_icon.xml.flat",
+        "source": "com.example.mobilenetclassifier.app-main-34:/drawable/ic_splash_icon.xml"
+    },
+    {
+        "merged": "com.example.mobilenetclassifier.app-debug-32:/drawable_progress_bar_custom.xml.flat",
+        "source": "com.example.mobilenetclassifier.app-main-34:/drawable/progress_bar_custom.xml"
+    },
+    {
+        "merged": "com.example.mobilenetclassifier.app-debug-32:/drawable_ic_image_placeholder.xml.flat",
+        "source": "com.example.mobilenetclassifier.app-main-34:/drawable/ic_image_placeholder.xml"
+    },
+    {
+        "merged": "com.example.mobilenetclassifier.app-debug-32:/drawable_bg_badge.xml.flat",
+        "source": "com.example.mobilenetclassifier.app-main-34:/drawable/bg_badge.xml"
+    }
+]

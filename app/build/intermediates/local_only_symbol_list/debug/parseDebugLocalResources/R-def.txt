@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color accent_green
+color background_color
+color card_background
+color colorAccent
+color divider_color
+color primary
+color primary_dark
+color progress_bg
+color text_primary
+color text_secondary
+color text_tertiary
+drawable bg_badge
+drawable ic_image_placeholder
+drawable ic_splash_icon
+drawable ic_upload
+drawable progress_bar_custom
+id btn_choose_image
+id card_predictions
+id iv_preview
+id placeholder_container
+id predictions_container
+id progress_confidence
+id tv_confidence
+id tv_label
+id tv_rank
+id tv_status
+layout activity_main
+layout item_prediction
+style Theme.App.Starting
+style Theme.MobileNetClassifier
